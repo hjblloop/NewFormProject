@@ -1,0 +1,35 @@
+{
+    "key": "a05b811a-4233-48bc-92f6-bd78bc19a2d2",
+    "uri": "/v3/api/open/adspy/list",
+    "params": {
+        "is_participle": false,
+        "shop_type": [
+        "magento",
+        "shopify"
+        ],
+        "extend_keywords": [
+        {
+            "type": 1,
+            "keywords": ["tech","ai","startup"]
+        },
+        {
+            "type": 2,
+            "keyword": "software"
+        },
+        {
+            "type": 2,
+            "keyword": "project"
+        }
+        ],
+        "plat_type": 1,
+        "search_type": 1,
+        "sort": 2,
+        "sort_type": "desc",
+        "current_page": 1,
+        "play_count_min": 1000,
+        "play_count_max": 10000,
+        "create_time_start": 1761580800,
+        "create_time_end": 1764172799,
+        "page_size": 5
+    }
+}
