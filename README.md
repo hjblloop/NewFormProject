@@ -30,6 +30,7 @@ Have the following installed on your machine:
 
     # Set both Gemini API Key and Pipiads API Token in .env
     PIPIADS_API_TOKEN=pipiads_api_token
+    
     GEMINI_API_KEY=your_gemini_api_key
 
     pip install -r requirements.txt
