@@ -25,6 +25,13 @@ Have the following installed on your machine:
     # Activate environment (Windows)
     .\venv\Scripts\activate
 
+    # Create your local configuration file
+    cp .env
+
+    # Set both Gemini API Key and Pipiads API Token in .env
+    PIPIADS_API_TOKEN=pipiads_api_token
+    GEMINI_API_KEY=your_gemini_api_key
+
     pip install -r requirements.txt
 
 3. Setting up frontend
